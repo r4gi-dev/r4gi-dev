@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm r4gi 👋
+こんにちは、r4giです。
 
-<!--
-**r4gi-dev/r4gi-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+- Student interested in servers and programming  
+- Mainly working with system-level and backend development  
 
-Here are some ideas to get you started:
+### Interests
+- Servers / Networking  
+- Programming languages  
+- System & tool development  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech
+- Languages: Rust, C, Lua, JavaScript  
+- Environment: Linux, Windows  
+- Tools: Git, GitHub, VS Code / Cursor  
+
+### Working On
+- Personal tools and experimental projects  
+- Learning and building small systems
