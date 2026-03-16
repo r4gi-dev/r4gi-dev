@@ -2,19 +2,18 @@
 こんにちは、r4giです。
 
 ### About Me
-- Student interested in servers and programming
-- Mainly working on system-level and backend development
+- A student interested in servers and programming
+- Primarily involved in FiveM script development
 
-### Interests
-- Servers / Networking
+### Areas of Interest
+- Servers
 - Programming languages
 - System and tool development
 
 ### Tech
-- Languages: Rust, Lua, TypeScript
-- Environment: Linux, Windows
-- Tools: Git, GitHub, VS Code, Antigravity
+- Languages: Lua, TypeScript
+- Environments: Linux, Windows
+- Tools: Git, GitHub, VS Code
 
-### Working On
-- Personal tools and experimental projects
-- Learning by building small systems
+### Current Projects
+- FiveM script development
