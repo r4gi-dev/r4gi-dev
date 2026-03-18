@@ -1,5 +1,4 @@
 ## Hi, I'm r4gi 👋
-こんにちは、r4giです。
 
 ### About Me
 - A student interested in servers and programming
